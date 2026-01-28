@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Palak 👋
+
+Frontend Developer  
+HTML • CSS • JavaScript
+
+Currently learning by building small projects.
+
 
 <!--
 **Palakrathod11/Palakrathod11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
